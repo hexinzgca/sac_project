@@ -1,0 +1,20 @@
+# 忽略生成的结构文件
+*.xyz
+
+# 忽略轨迹文件
+*.traj
+
+# 忽略临时文件
+*.tmp
+
+# 忽略Python编译文件
+__pycache__/
+*.pyc
+
+# 忽略IDE相关文件
+.vscode/
+.idea/
+
+# 忽略环境文件
+venv/
+env/
